@@ -1,7 +1,7 @@
 ## Hi there 
 
 # About Me:
-BCA Student | Tech Enthusiast | Passionate about Programming ans Software Development<br>Open to internship and opportunities in AI, backend, and full-stack development<br>where i can contribute, grow, and make a meaningful impact.
+BCA Student | Tech Enthusiast | Passionate about Programming and Software Development<br>Open to internship and opportunities in AI, backend, and full-stack development<br>where i can contribute, grow, and make a meaningful impact.
 
 
 ## Socials:
